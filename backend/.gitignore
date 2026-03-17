@@ -1,5 +1,6 @@
 .env
 .env.*
+!.env.production.example
 keys/*.json
 !keys/.gitkeep
 # Uploaded files

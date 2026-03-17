@@ -9,6 +9,10 @@ const normalizeBaseUrl = (value) => {
   return trimmed.endsWith("/") ? trimmed.slice(0, -1) : trimmed;
 };
 
+const publicHostBaseUrl = process.env.KOYEB_PUBLIC_DOMAIN
+  ? `https://${process.env.KOYEB_PUBLIC_DOMAIN}`
+  : null;
+
 const normalizeSameSite = (value) => {
   const normalized = value?.trim().toLowerCase();
   switch (normalized) {
@@ -84,7 +88,11 @@ const resolvePublicBaseUrl = (req) => {
     return `${req.protocol}://${requestHost}`;
   }
 
-  return normalizeBaseUrl(process.env.BACKEND_URL) || `http://localhost:${process.env.PORT || 5000}`;
+  return (
+    normalizeBaseUrl(process.env.BACKEND_URL) ||
+    normalizeBaseUrl(publicHostBaseUrl) ||
+    `http://localhost:${process.env.PORT || 5000}`
+  );
 };
 
 module.exports = {

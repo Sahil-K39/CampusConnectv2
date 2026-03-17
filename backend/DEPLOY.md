@@ -15,7 +15,7 @@ This backend is now prepared to run on any host that can run a Docker container 
 
 ## Production environment
 
-Copy [`.env.production.example`](/C:/CODEX/Campusconnect/CampusConnect-v2/backend/.env.production.example) and fill in the real values.
+Copy `backend/.env.production.example` and fill in the real values.
 
 Important values:
 
@@ -58,7 +58,7 @@ If you already installed the app, you can also open `Profile > Connection > Set 
 
 ## Web app after deployment
 
-Set [`.env.example`](/C:/CODEX/Campusconnect/CampusConnect-v2/frontend/.env.example) values like this in your deployed frontend environment:
+Set `frontend/.env.production.example` values like this in your deployed frontend environment:
 
 ```env
 VITE_API_URL=https://api.yourdomain.com/api
