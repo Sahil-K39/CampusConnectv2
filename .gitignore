@@ -4,3 +4,6 @@ node_modules
 firebase-adminsdk.json
 .next
 campus-connect-6730f-firebase-adminsdk-fbsvc-813ce0aff3.json
+/google-services.json
+/mobile/android/app/google-services.json
+**/GoogleService-Info.plist
