@@ -1,0 +1,7 @@
+.env
+.env.*
+keys/*.json
+!keys/.gitkeep
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
